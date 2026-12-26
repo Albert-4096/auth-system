@@ -61,3 +61,5 @@ The `docker-compose.yml` includes a Postgres database and the Node.js applicatio
 
 ## License
 ISC
+
+Made by [Albert Gabor](https://alberyt.xyz/).
